@@ -72,5 +72,3 @@ frontend/      Next.js storefront and administrator interface
 mock-internal/ Controlled loopback fictional service
 
 ```
-
-See `CONTRIBUTING.md` for development conventions and `database/README.md` for database details.
