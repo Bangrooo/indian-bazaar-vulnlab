@@ -1,0 +1,8 @@
+import type { Metadata } from 'next';
+import { cardClass, PageHeader } from '@/components/UI';
+
+export const metadata: Metadata = { title: 'Privacy policy — Indian Bazaar' };
+
+export default function PrivacyPage() {
+  return <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6"><PageHeader eyebrow="Legal" title="Privacy policy" description="This policy describes the fictional demonstration store’s local data handling." /><div className={`${cardClass} mt-8 space-y-6 p-6 text-sm leading-7 text-slate-600 sm:p-8`}><section><h2 className="text-lg font-semibold text-slate-950">Information we store</h2><p className="mt-2">The demonstration application stores the account details, addresses, wish list items, reviews, contact messages, carts, and orders that you choose to enter. It does not collect real payment card information.</p></section><section><h2 className="text-lg font-semibold text-slate-950">Local demonstration environment</h2><p className="mt-2">Data is kept in the local PostgreSQL database used by this project. It is not shared with a payment processor or a real fulfilment service.</p></section><section><h2 className="text-lg font-semibold text-slate-950">Your choices</h2><p className="mt-2">You can edit your profile and addresses, remove wishlist items, and log out from your account page. This demonstration does not provide a real data-deletion or marketing service.</p></section><section><h2 className="text-lg font-semibold text-slate-950">Contact</h2><p className="mt-2">Questions about this fictional policy can be sent through the Contact page.</p></section></div></div>;
+}
