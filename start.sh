@@ -12,15 +12,18 @@ for command_name in node npm; do
   fi
 done
 
+
 # Create local environment files on the first run.
-if [ ! -f backend/.env ]; then
+if [ ! -f backend/.env ] && [ -f backend/.env.example ]; then
   cp backend/.env.example backend/.env
   echo "Created backend/.env"
 fi
-if [ ! -f frontend/.env.local ]; then
+
+if [ ! -f frontend/.env.local ] && [ -f frontend/.env.example ]; then
   cp frontend/.env.example frontend/.env.local
   echo "Created frontend/.env.local"
 fi
+
 
 # Install dependencies only when they are missing. The backend check also
 # covers checkouts updated with the embedded database dependency.
