@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Environment (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs and TypeScript incremental output
+*.log
+*.tsbuildinfo
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Dedicated local file sandbox
+backend/sandbox/*
+!backend/sandbox/.gitkeep
+
+# Test / coverage output
+coverage/
+
+# Local-only documentation and evidence
+.private-security/
+
+# Project-managed embedded PostgreSQL data and readiness file
+.local/
